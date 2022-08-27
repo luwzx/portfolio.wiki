@@ -8,17 +8,30 @@ Não tive dificuldades ao elaborar as anotações.
 - As anotações foram feitas junto ao professor, as funções que mais tinha dúvidas são as de Array e Arrylist e por este motivo dei prioridade a essas anotações. Não tive dificuldades para elaborar essas anotações pois foi feita em sala de aula e com o professor para tirar as dúvidas.
 ### Array
 Vetores - Repositório de dados
+
 Possui tamanho estático (fixo)
+
 tipo[] nomeDoArray = new tipo[tamanho]
+
 Posições - [0][1][2][3][...][tamanho-1]
+
 Adiciona - nomeDoArray[posicao] = dado;
+
+
 ### ArrayList
 Lista - Repositório de dados
+
 Possui tamanho dinâmico (Adaptável)
+
 ArrayList<tipo> nomeDaLista = new ArrayList<>();
+
 Posições - [0][1][2][3][tamanho-1]
+
 Adiciona - add
+
 Remover  - remove
+
 Posição do dado -indexOf
+
 Alterar dado - set
 
